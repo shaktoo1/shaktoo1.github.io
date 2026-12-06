@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BASMA – Offer a Driveway Parking Space</title>
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#1d2a24;--mut:#5b6b63;--line:#d5dcd7;--acc:#1f6f4f;--accink:#fff;--warn:#b3261e;--soft:#e8f1ec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111815;--card:#1a2420;--ink:#e8efeb;--mut:#9db0a6;--line:#2f3d37;--acc:#4fb98a;--accink:#08130e;--warn:#ff8a80;--soft:#22322b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111815;--card:#1a2420;--ink:#e8efeb;--mut:#9db0a6;--line:#2f3d37;--acc:#4fb98a;--accink:#08130e;--warn:#ff8a80;--soft:#22322b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 16px}
+h1{font-size:1.45rem;line-height:1.25;margin:0 0 4px}h2{font-size:1.1rem;margin:0 0 10px}
+.mut{color:var(--mut);font-size:.92rem}
+ul{padding-left:1.2rem;margin:.4rem 0}li{margin:.3rem 0}
+.sum{background:var(--soft);border-color:var(--acc)}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input[type=text],input[type=number],input[type=tel],input[type=email],input[type=password],select,textarea{width:100%;font:inherit;font-size:16px;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+@media(max-width:520px){.g2{grid-template-columns:1fr}}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:8px 0;min-height:32px}
+.chk input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--acc)}
+button,.btn{font:inherit;font-weight:600;min-height:46px;padding:10px 18px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:var(--accink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.sec,.btn.sec{background:transparent;color:var(--acc)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.row>*{flex:1 1 150px}
+canvas{width:100%;height:150px;background:#fff;border:2px dashed var(--line);border-radius:10px;touch-action:none;display:block}
+.err{color:var(--warn);font-weight:600;margin-top:10px}
+.tabs{display:flex;gap:8px;margin:0 0 14px}.tabs button{flex:1}
+.hid{display:none!important}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:12px}
+.stat{background:var(--soft);border-radius:10px;padding:10px}.stat b{display:block;font-size:1.5rem}
+.footlink{text-align:center;margin:24px 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="tabs hid" id="tabs">
+  <button id="tf" type="button">Resident form</button>
+  <button class="sec" id="tr" type="button">Coordinator register</button>
+  <button class="sec" id="outBtn" type="button">Sign out</button>
+</div>
+
+<section id="vf">
+<div class="card"><h1>Offer a driveway space for Friday prayers</h1>
+<div class="mut">BASMA (Belmont &amp; Sutton Muslim Assembly) · Former Ambulance Station, Dorset Road, Belmont SM2 6JH</div></div>
+
+<div class="card sum"><h2>Please read first – what this is about</h2>
+<ul>
+<li><b>The plan:</b> BASMA is re-applying to Sutton Council for a community centre and prayer facilities at the former Ambulance Station, Dorset Road.</li>
+<li><b>The Council’s worry:</b> on Fridays (Jumu’ah) and other busy times, worshippers’ cars could spill onto nearby streets and inconvenience neighbours.</li>
+<li><b>How you can help:</b> if you have a spare driveway space, you can offer it – <b>free and voluntary</b> – to registered worshippers who cannot walk, cycle or use public transport.</li>
+<li><b>Your offer is not a contract.</b> You can withdraw any time with 14 days’ notice (or straight away if there is a problem). It is evidence of local support, not a planning consent.</li>
+<li><b>What BASMA promises:</b> a named Parking Coordinator, registered drivers only, a weekly rota, same-day response to any issue, a review after 3 months, and never any request for payment.</li>
+<li><b>Drivers must:</b> arrive and leave quietly, park only in the allocated space and agreed times, never block the pavement or neighbours’ access, and car-share where possible.</li>
+<li>Can’t offer a space but support the centre? Enter <b>0</b> spaces and sign – that still helps.</li>
+<li><b>Parking Coordinator:</b> Dr Amir · <a href="tel:07895198505">07895198505</a> · <a href="mailto:basmacommunity@gmail.com">basmacommunity@gmail.com</a></li>
+</ul></div>
+
+<form id="f" class="card" novalidate onsubmit="return false">
+<h2>Your details</h2>
+<label for="name">Full name</label><input type="text" id="name" autocomplete="name">
+<label for="addr">Address</label><input type="text" id="addr" autocomplete="street-address" placeholder="House number and road">
+<div class="g2"><div><label for="pc">Postcode</label><input type="text" id="pc" autocomplete="postal-code" placeholder="SM2 6JH"></div>
+<div><label for="walk">Walk to Dorset Road (minutes, estimate)</label><input type="number" id="walk" min="0" max="60" inputmode="numeric"></div></div>
+<label for="contact">Mobile or email</label><input type="text" id="contact" autocomplete="tel" placeholder="So the Parking Coordinator can reach you">
+
+<h2 style="margin-top:22px">Your offer</h2>
+<div class="g2"><div><label for="sp">Number of driveway spaces</label><input type="number" id="sp" min="0" max="10" inputmode="numeric" value="1"></div>
+<div><label for="ten">Own or rent?</label><select id="ten"><option>Own</option><option>Rent</option><option>Leasehold</option></select></div></div>
+<div id="llw" class="hid"><label class="chk"><input type="checkbox" id="ll"><span>I hold (or will obtain) my landlord’s / managing agent’s written consent</span></label></div>
+<label>When can the space be used? (tick all that apply)</label>
+<label class="chk"><input type="checkbox" name="t" value="fri"><span>Friday Jumu’ah prayers</span></label>
+<label class="chk"><input type="checkbox" name="t" value="daily"><span>Daily prayers</span></label>
+<label class="chk"><input type="checkbox" name="t" value="eve"><span>Weekday evenings</span></label>
+<label class="chk"><input type="checkbox" name="t" value="wknd"><span>Weekends / classes</span></label>
+<label class="chk"><input type="checkbox" name="t" value="eid"><span>Eid prayers and special occasions</span></label>
+<label class="chk"><input type="checkbox" name="t" value="tar"><span>Ramadan evening (Taraweeh) prayers</span></label>
+<label for="det">Times in detail (optional)</label><input type="text" id="det" placeholder="e.g. Fridays 12:00–14:30">
+<div class="g2"><div><label for="veh">Vehicle size limit (optional)</label><input type="text" id="veh" placeholder="e.g. standard car only"></div>
+<div><label for="hc">Usable when your own car is at home?</label><select id="hc"><option>No</option><option>Yes</option></select></div></div>
+
+<h2 style="margin-top:22px">Declaration and signature</h2>
+<label class="chk"><input type="checkbox" id="d1"><span>I live at this address and am entitled to decide who may park on the driveway.</span></label>
+<label class="chk"><input type="checkbox" id="d2"><span>I have checked, or will check, that this does not breach my mortgage, lease, deeds or home insurance.</span></label>
+<label class="chk"><input type="checkbox" id="d3"><span>I understand the offer is voluntary, unpaid and non-contractual, and can be withdrawn on 14 days’ notice.</span></label>
+<label class="chk"><input type="checkbox" id="hide"><span>Please <b>do not</b> show my name or address in a public document – submit an anonymised summary (street and number of spaces only) to the Council.</span></label>
+<div class="mut" style="margin-top:8px">Your details are used only to show the Council that off-street parking is available and to run the scheme. They are shared only with the Parking Coordinator and, where needed, the London Borough of Sutton. You can ask to be removed at any time.</div>
+<label>Sign with your finger or mouse</label>
+<canvas id="cv"></canvas>
+<div class="row"><button class="sec" id="clr" type="button">Clear signature</button></div>
+<div class="err" id="err" role="alert"></div>
+<div class="row"><button id="go" type="button">Sign &amp; submit my offer</button></div>
+</form>
+
+<div id="done" class="card hid"><h2 id="dh"></h2><p id="dp"></p>
+<div id="fb" class="hid"><p>Please send this message to the BASMA Parking Coordinator on WhatsApp or email (press <b>Copy</b>, then paste it into the chat):</p>
+<textarea id="code" readonly></textarea>
+<div class="row"><button id="cp" type="button">Copy</button><button class="sec" id="sh" type="button">Share…</button><a class="btn sec" id="wa" target="_blank" rel="noopener">Open WhatsApp</a></div></div>
+<div class="row"><button class="sec" id="again" type="button">Add another household</button></div></div>
+
+<div class="footlink"><button type="button" class="btn sec" id="openLogin" style="min-height:36px;padding:6px 14px;font-size:.88rem">Coordinator login</button></div>
+</section>
+
+<section id="vlogin" class="hid">
+<div class="card">
+  <h2>Coordinator sign in</h2>
+  <p class="mut">Sign in with your coordinator account to view live responses and download the Excel register.</p>
+  <label for="lemail">Email</label><input type="email" id="lemail" autocomplete="username">
+  <label for="lpass">Password</label><input type="password" id="lpass" autocomplete="current-password">
+  <div class="err" id="lerr" role="alert"></div>
+  <div class="row">
+    <button id="loginBtn" type="button">Sign in</button>
+    <button class="sec" id="backFormBtn" type="button">Back to form</button>
+  </div>
+</div>
+</section>
+
+<section id="vr" class="hid">
+<div class="card"><h2>Coordinator register</h2><div class="stats" id="stats"></div>
+<div class="row"><button id="xl" type="button">Download Excel register</button></div><div class="mut" id="xm" style="margin-top:8px"></div></div>
+<div class="card"><h2>Responses</h2><div class="sc"><table id="tb"></table></div></div>
+<div class="card"><h2>Import messages</h2><div class="mut">Paste WhatsApp or email messages that residents sent (they contain a code starting BASMA1:). They are added to the register.</div>
+<textarea id="imp" placeholder="Paste here"></textarea><div class="row"><button class="sec" id="ib" type="button">Import</button></div><div class="mut" id="im" style="margin-top:8px"></div></div>
+</section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+// 1. Replace with your Firebase project config from Firebase Console -> Project Settings
+var FIREBASE_CONFIG = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT.appspot.com",
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId: "YOUR_APP_ID"
+};
+
+var CFG={wa:"447895198505"},rowsA=[],rowsB=[];
+var $=function(s){return document.querySelector(s)},db=null,auth=null,rows=[],sig=false,regStarted=false;
+var T=[["fri","Fri Jumu’ah"],["daily","Daily prayers"],["eve","Weekday evenings"],["wknd","Weekends / classes"],["eid","Eid prayers"],["tar","Ramadan Taraweeh"]];
+function yn(v){return v?"Yes":"No"}
+
+function show(v){
+  $("#vf").classList.toggle("hid",v!="f");
+  $("#vlogin").classList.toggle("hid",v!="login");
+  $("#vr").classList.toggle("hid",v!="r");
+  $("#tf").className=v=="f"?"":"sec";
+  $("#tr").className=v=="r"?"":"sec";
+  window.scrollTo(0,0);
+}
+
+$("#tf").onclick=function(){show("f")};
+$("#tr").onclick=function(){show("r")};
+$("#openLogin").onclick=function(){
+  if(auth && auth.currentUser){show("r")}else{show("login")}
+};
+$("#backFormBtn").onclick=function(){show("f")};
+$("#ten").onchange=function(){$("#llw").classList.toggle("hid",this.value=="Own")};
+
+/* signature pad */
+var cv=$("#cv"),cx,drawing=false;
+function initCv(){var r=window.devicePixelRatio||1;cv.width=cv.offsetWidth*r;cv.height=cv.offsetHeight*r;cx=cv.getContext("2d");cx.scale(r,r);cx.lineWidth=2.4;cx.lineCap="round";cx.lineJoin="round";cx.strokeStyle="#111"}
+function pt(e){var b=cv.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]}
+cv.addEventListener("pointerdown",function(e){drawing=true;cv.setPointerCapture(e.pointerId);var p=pt(e);cx.beginPath();cx.moveTo(p[0],p[1]);cx.lineTo(p[0]+.1,p[1]+.1);cx.stroke();sig=true;e.preventDefault()});
+cv.addEventListener("pointermove",function(e){if(!drawing)return;var p=pt(e);cx.lineTo(p[0],p[1]);cx.stroke();e.preventDefault()});
+["pointerup","pointercancel"].forEach(function(n){cv.addEventListener(n,function(){drawing=false})});
+$("#clr").onclick=function(){cx.clearRect(0,0,cv.width,cv.height);sig=false};
+window.addEventListener("resize",function(){if(!sig)initCv()});
+initCv();
+
+function sigImg(){var c=document.createElement("canvas");c.width=240;c.height=80;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,240,80);x.drawImage(cv,0,0,240,80);return c.toDataURL("image/jpeg",.45)}
+function enc(o){return "BASMA1:"+btoa(unescape(encodeURIComponent(JSON.stringify(o))))}
+function dec(s){return JSON.parse(decodeURIComponent(escape(atob(s))))}
+function val(i){return $(i).value.trim()}
+
+$("#go").onclick=async function(){
+ var e=$("#err");e.textContent="";
+ var sp=parseInt($("#sp").value,10),ts=[].slice.call(document.querySelectorAll("[name=t]:checked")).map(function(x){return x.value});
+ var m=!val("#name")?"Please enter your full name.":!val("#addr")?"Please enter your address.":!val("#pc")?"Please enter your postcode.":!val("#contact")?"Please enter a mobile number or email.":isNaN(sp)||sp<0?"Enter the number of spaces (0 if you can only support).":sp>0&&!ts.length?"Please tick when the space can be used.":sp>0&&$("#ten").value!="Own"&&!$("#ll").checked?"Please confirm landlord consent, or choose Own.":!($("#d1").checked&&$("#d2").checked&&$("#d3").checked)?"Please tick all three declarations.":!sig?"Please sign in the box.":"";
+ if(m){e.textContent=m;return}
+ var r={id:Date.now().toString(36)+Math.random().toString(36).slice(2,8),ts:Date.now(),name:val("#name"),addr:val("#addr"),pc:val("#pc").toUpperCase(),walk:val("#walk"),sp:sp,det:val("#det"),ten:$("#ten").value,ll:$("#ten").value=="Own"?"n/a":yn($("#ll").checked),veh:val("#veh"),hc:$("#hc").value,contact:val("#contact"),hide:yn($("#hide").checked),date:new Date().toISOString().slice(0,10)};
+ T.forEach(function(t){r[t[0]]=yn(ts.indexOf(t[0])>-1)});
+ r.sig=sigImg();
+ var saved=false;
+ if(db){
+   try{
+     await db.collection("offers").doc(r.id).set(r);
+     saved=true;
+   }catch(x){saved=false;}
+ }
+ $("#f").classList.add("hid");$("#done").classList.remove("hid");
+ $("#dh").textContent=saved?"Thank you – your offer is recorded":"Thank you – one last step";
+ $("#dp").textContent=saved?"The BASMA Parking Coordinator will be in touch. You can withdraw your offer at any time.":"Your signed offer is ready. Please send it to the Parking Coordinator so it is added to the register.";
+ $("#fb").classList.toggle("hid",saved);
+ if(!saved){var t="BASMA parking offer – "+r.name+", "+r.addr+", "+r.pc+" – "+r.sp+" space(s)\n"+enc(r);$("#code").value=t;$("#wa").href="https://wa.me/"+CFG.wa}
+ window.scrollTo(0,0);
+};
+$("#cp").onclick=function(){var c=$("#code");c.select();try{navigator.clipboard.writeText(c.value)}catch(x){document.execCommand("copy")}this.textContent="Copied ✓"};
+if(navigator.share)$("#sh").onclick=function(){navigator.share({text:$("#code").value}).catch(function(){})};else $("#sh").classList.add("hid");
+$("#again").onclick=function(){$("#f").reset();$("#llw").classList.add("hid");$("#clr").onclick();$("#done").classList.add("hid");$("#f").classList.remove("hid");$("#cp").textContent="Copy";window.scrollTo(0,0)};
+
+/* coordinator register */
+function cell(tr,t,tag){var c=document.createElement(tag||"td");c.textContent=t;tr.appendChild(c)}
+function render(){
+ var tb=$("#tb");tb.textContent="";var h=document.createElement("tr");["Name","Address","Postcode","Spaces","Fri","Walk","Tenure","Contact","Signed","Hide"].forEach(function(x){cell(h,x,"th")});tb.appendChild(h);
+ var sp=0,fr=0,hh=0;
+ rows.forEach(function(r){var tr=document.createElement("tr");[r.name,r.addr,r.pc,r.sp,r.fri,r.walk,r.ten,r.contact,r.date,r.hide].forEach(function(x){cell(tr,x==null?"":x)});tb.appendChild(tr);if(r.sp>0)hh++;sp+=+r.sp||0;if(r.fri=="Yes")fr+=+r.sp||0});
+ $("#stats").innerHTML="<div class='stat'><b>"+rows.length+"</b>responses</div><div class='stat'><b>"+hh+"</b>households offering</div><div class='stat'><b>"+sp+"</b>spaces offered</div><div class='stat'><b>"+fr+"</b>spaces for Friday</div>"
+}
+
+function startReg(){
+ if(regStarted)return;
+ regStarted=true;
+ var er=function(){$("#xm").textContent="Could not load responses."},mg=function(){rows=rowsA.concat(rowsB).sort(function(a,b){return a.ts-b.ts});render()};
+ db.collection("offers").onSnapshot(function(s){rowsA=s.docs.map(function(d){return d.data()});mg()},er);
+ db.collection("imported").onSnapshot(function(s){rowsB=s.docs.map(function(d){return d.data()});mg()},er);
+
+ $("#xl").onclick=function(){
+  if(typeof XLSX==="undefined"){$("#xm").textContent="Excel library failed to load.";return}
+  var out=rows.map(function(r,i){var o={"No.":i+1,"Full name":r.name,"Address":r.addr,"Postcode":r.pc,"Walk to site (min)":r.walk,"No. of spaces":r.sp};T.forEach(function(t){o[t[1]]=r[t[0]]});
+   o["Times detail"]=r.det;o["Own / Rent / Leasehold"]=r.ten;o["Landlord consent held?"]=r.ll;o["Max vehicle size"]=r.veh;o["Usable when resident’s car is home?"]=r.hc;o["Phone / email"]=r.contact;o["Signed form received?"]="Yes (online)";o["Date signed"]=r.date;o["Hide details publicly?"]=r.hide;o["Status"]="Pending";o["Notes"]="";return o});
+  var wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(out),"Offers");
+  try{
+    XLSX.writeFile(wb,"BASMA_Residents_Parking_Offers_Register.xlsx");
+    $("#xm").textContent="Downloaded BASMA_Residents_Parking_Offers_Register.xlsx.";
+  }catch(x){$("#xm").textContent="Download was not completed."}
+ };
+
+ $("#ib").onclick=async function(){
+  var m=[].slice.call($("#imp").value.matchAll(/BASMA1:([A-Za-z0-9+\/=]+)/g)),n=0;
+  for(var i=0;i<m.length;i++){try{var r=dec(m[i][1]);if(/^[\w-]{6,40}$/.test(r.id)&&typeof r.name=="string"){await db.collection("imported").doc(r.id).set(r);n++}}catch(x){}}
+  $("#im").textContent=n+" of "+m.length+" message(s) imported.";if(n)$("#imp").value=""
+ };
+}
+
+/* Firebase init & auth */
+$("#loginBtn").onclick=async function(){
+ $("#lerr").textContent="";
+ if(!auth){$("#lerr").textContent="Firebase is not configured yet.";return}
+ try{
+   await auth.signInWithEmailAndPassword(val("#lemail"),$("#lpass").value);
+   $("#lpass").value="";
+ }catch(err){
+   $("#lerr").textContent=err.message||"Sign-in failed.";
+ }
+};
+$("#outBtn").onclick=async function(){
+ if(auth)await auth.signOut();
+ show("f");
+};
+
+(function initFirebase(){
+ if(!FIREBASE_CONFIG || FIREBASE_CONFIG.apiKey==="YOUR_API_KEY")return;
+ try{
+   firebase.initializeApp(FIREBASE_CONFIG);
+   db=firebase.firestore();
+   auth=firebase.auth();
+   auth.onAuthStateChanged(function(user){
+     if(user){
+       $("#tabs").classList.remove("hid");
+       $("#openLogin").classList.add("hid");
+       startReg();
+       show("r");
+     }else{
+       $("#tabs").classList.add("hid");
+       $("#openLogin").classList.remove("hid");
+     }
+   });
+ }catch(e){}
+})();
+</script>
+</body>
+</html>
